@@ -1,19 +1,36 @@
-![cuk3 · JavaScript, Bash, Docker](./assets/cover.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/cuk3/cuk3/main/assets/night/skyline.png">
+  <img src="./assets/night/skyline.gif" width="100%" alt="cuk3 — веб-разработка и автоматизация. Ночной город и кот у компьютера на крыше.">
+</picture>
 
-### <img src="./assets/catalog.png" width="26" height="26" align="absmiddle" alt=""> &nbsp; Murin Proxy
+<h2 align="center">Привет, я cuk3! &nbsp;<img src="./assets/night/cat.svg" width="38" alt=""></h2>
 
-В каталоге можно сравнить подключения, посмотреть время последней проверки и выбрать сервер. В демо оценки хранятся в браузере. В расширенной версии порядок серверов зависит от замеров из трёх точек и отзывов пользователей.
+<p align="center">
+  Пишу веб-приложения на JavaScript и автоматизирую настройку серверов на Linux.<br>
+  Для <a href="https://github.com/cuk3/murin-proxy"><strong>Murin Proxy</strong></a> сделал каталог с рейтингом и <a href="https://github.com/cuk3/MTProto-telegram-server">скрипт для запуска своего сервера</a>.
+</p>
 
-[Открыть демо](https://cuk3.github.io/murin-proxy/) &nbsp;·&nbsp; [Код приложения](https://github.com/cuk3/murin-proxy/tree/deploy/render) &nbsp;·&nbsp; [Алгоритм рейтинга](https://github.com/cuk3/murin-proxy/blob/deploy/render/ranking.js)
+<p align="center">
+  <img src="./assets/night/stack.svg" alt="JavaScript, HTML5, CSS3, Bash, Docker, Linux, Git и GitHub" width="418">
+</p>
 
-### <img src="./assets/terminal.png" width="26" height="26" align="absmiddle" alt=""> &nbsp; Установщик MTProto для Linux
+<h3 align="center"><img src="./assets/night/spark.svg" width="44" alt=""> &nbsp; Мои проекты &nbsp; <img src="./assets/night/spark-right.svg" width="44" alt=""></h3>
 
-Написал Bash-скрипт для запуска MTProto на новом сервере. Он устанавливает Docker, если его нет, создаёт конфигурацию и проверяет, что контейнер запустился.
+<p align="center">
+  <a href="https://cuk3.github.io/murin-proxy/"><img src="./assets/night/catalog.png" width="266" alt="Murin Proxy. Открыть демо каталога с отметками времени проверки и локальными оценками."></a> &nbsp;
+  <a href="https://github.com/cuk3/MTProto-telegram-server/blob/main/install.sh"><img src="./assets/night/linux.png" width="266" alt="MTProto для Linux. Посмотреть Bash-скрипт для настройки и запуска контейнера Docker."></a> &nbsp;
+  <a href="https://cuk3.github.io/"><img src="./assets/night/connect.png" width="266" alt="Открыть страницу подключения к Telegram по ссылке или QR-коду."></a>
+</p>
 
-[Посмотреть скрипт](https://github.com/cuk3/MTProto-telegram-server/blob/main/install.sh) &nbsp;·&nbsp; [Инструкция и FAQ](https://github.com/cuk3/MTProto-telegram-server#readme)
+<details>
+<summary><strong>Как устроены проекты</strong> · код и документация</summary>
 
-### <img src="./assets/page.png" width="26" height="26" align="absmiddle" alt=""> &nbsp; Страница подключения к Telegram
+- **[Рейтинг серверов](https://github.com/cuk3/murin-proxy/blob/deploy/render/ranking.js)**. Демо хранит оценки в браузере. В [расширенной версии](https://github.com/cuk3/murin-proxy/tree/deploy/render) серверы сравниваются по свежим замерам из трёх точек. При равных результатах учитываются отзывы.
+- **[Установщик для Linux](https://github.com/cuk3/MTProto-telegram-server#readme)**. Скрипт проверяет наличие Docker, создаёт конфигурацию и запускает контейнер. В инструкции есть пример вывода и предупреждение о повторной установке.
+- **[Интерфейс подключения](https://github.com/cuk3/cuk3.github.io/blob/master/app.js)**. При выборе сервера JavaScript обновляет ссылку и QR-код без перезагрузки. Если браузер не даёт скопировать ссылку автоматически, она остаётся доступной для ручного копирования.
 
-При выборе сервера ссылка и QR-код меняются без перезагрузки страницы. На телефоне можно сразу открыть Telegram, а с экрана компьютера — отсканировать код.
+</details>
 
-[Открыть сайт](https://cuk3.github.io/) &nbsp;·&nbsp; [Код интерфейса](https://github.com/cuk3/cuk3.github.io/blob/master/app.js)
+<picture>
+  <img src="./assets/night/night-train.svg" width="100%" alt="">
+</picture>
