@@ -7,7 +7,8 @@
 
 <p align="center">
   Пишу веб-приложения на JavaScript и автоматизирую настройку серверов на Linux.<br>
-  Для <a href="https://github.com/cuk3/murin-proxy"><strong>Murin Proxy</strong></a> сделал каталог с рейтингом и <a href="https://github.com/cuk3/MTProto-telegram-server">скрипт для запуска своего сервера</a>.
+  Сделал <a href="https://murin-proxy.onrender.com/"><strong>Murin Proxy</strong></a> — каталог прокси для Telegram с рейтингом и отзывами.<br>
+  Для тех, кто хочет запустить свой сервер, написал <a href="https://github.com/cuk3/MTProto-telegram-server">установщик на Bash</a>.
 </p>
 
 <p align="center">
@@ -17,7 +18,7 @@
 <h3 align="center"><img src="./assets/night/spark.svg" width="44" alt=""> &nbsp; Мои проекты &nbsp; <img src="./assets/night/spark-right.svg" width="44" alt=""></h3>
 
 <p align="center">
-  <a href="https://cuk3.github.io/murin-proxy/"><img src="./assets/night/catalog.png" width="266" alt="Murin Proxy. Открыть демо каталога с отметками времени проверки и локальными оценками."></a> &nbsp;
+  <a href="https://murin-proxy.onrender.com/"><img src="./assets/night/murin-proxy.png" width="266" alt="Murin Proxy. Открыть каталог прокси для Telegram с проверками из трёх точек и отзывами за сутки."></a> &nbsp;
   <a href="https://github.com/cuk3/MTProto-telegram-server/blob/main/install.sh"><img src="./assets/night/linux.png" width="266" alt="MTProto для Linux. Посмотреть Bash-скрипт для настройки и запуска контейнера Docker."></a> &nbsp;
   <a href="https://cuk3.github.io/"><img src="./assets/night/connect.png" width="266" alt="Открыть страницу подключения к Telegram по ссылке или QR-коду."></a>
 </p>
@@ -25,7 +26,7 @@
 <details>
 <summary><strong>Как устроены проекты</strong> · код и документация</summary>
 
-- **[Рейтинг серверов](https://github.com/cuk3/murin-proxy/blob/deploy/render/ranking.js)**. Демо хранит оценки в браузере. В [расширенной версии](https://github.com/cuk3/murin-proxy/tree/deploy/render) серверы сравниваются по свежим замерам из трёх точек. При равных результатах учитываются отзывы.
+- **[Murin Proxy](https://github.com/cuk3/murin-proxy/tree/deploy/render)**. В каталог попадают прокси, которые прошли не меньше 9 из 10 проверок в каждой из трёх точек. Через час без свежих проверок прокси исчезает из списка. При равных результатах [алгоритм рейтинга](https://github.com/cuk3/murin-proxy/blob/deploy/render/ranking.js) учитывает отзывы за последние сутки.
 - **[Установщик для Linux](https://github.com/cuk3/MTProto-telegram-server#readme)**. Скрипт проверяет наличие Docker, создаёт конфигурацию и запускает контейнер. В инструкции есть пример вывода и предупреждение о повторной установке.
 - **[Интерфейс подключения](https://github.com/cuk3/cuk3.github.io/blob/master/app.js)**. При выборе сервера JavaScript обновляет ссылку и QR-код без перезагрузки. Если браузер не даёт скопировать ссылку автоматически, она остаётся доступной для ручного копирования.
 
